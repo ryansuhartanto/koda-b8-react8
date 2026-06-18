@@ -1,5 +1,7 @@
 import React from "react";
 
+import { useLocalStorage } from "#/hooks/localStorage";
+
 /**
  * @typedef AuthContextValue
  * @prop {string} email
@@ -15,7 +17,7 @@ export const AuthContext = React.createContext();
  * @param {React.PropsWithChildren}
  */
 export default function AuthProvider({ children }) {
-	const [auth, setAuth] = React.useState();
+	const [auth, setAuth] = useLocalStorage("auth");
 
 	return (
 		<AuthContext.Provider value={[auth, setAuth]}>
