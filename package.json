@@ -1,9 +1,9 @@
 {
-	"name": "react7",
+	"name": "react8",
 	"private": true,
 	"license": "MIT",
 	"author": "Ryan Suhartanto <suhartanto@kekkon.nexus>",
-	"repository": "ryansuhartanto/koda-b8-react7",
+	"repository": "ryansuhartanto/koda-b8-react8",
 	"type": "module",
 	"imports": {
 		"#/*": "./src/*"
