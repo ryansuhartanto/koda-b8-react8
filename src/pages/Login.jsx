@@ -66,7 +66,7 @@ export default function Login() {
 			</label>
 			<button
 				type="submit"
-				className="px-3 py-2 bg-black text-white rounded-sm"
+				className="px-3 py-2 bg-black text-white rounded-sm cursor-pointer"
 			>
 				Log in
 			</button>
