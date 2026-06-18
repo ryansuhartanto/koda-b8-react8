@@ -9,6 +9,17 @@ import React from "react";
 /**
  * @type {React.Context<AuthContextValue>}
  */
-const AuthContext = React.createContext();
+export const AuthContext = React.createContext();
 
-export default AuthContext;
+/**
+ * @param {React.PropsWithChildren}
+ */
+export default function AuthProvider({ children }) {
+	const [auth, setAuth] = React.useState();
+
+	return (
+		<AuthContext.Provider value={[auth, setAuth]}>
+			{children}
+		</AuthContext.Provider>
+	);
+}
