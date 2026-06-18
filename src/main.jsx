@@ -8,6 +8,16 @@ const router = createBrowserRouter([
 	{
 		path: "/",
 		Component: App,
+		children: [
+			{
+				index: true,
+				Component: React.lazy(() => import("#/pages/index")),
+			},
+			{
+				path: "login",
+				Component: React.lazy(() => import("#/pages/Login")),
+			},
+		],
 	},
 ]);
 
