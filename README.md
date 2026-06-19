@@ -1,6 +1,6 @@
 # Context-aware Auth
 
-React exercise for implementing local storage hook and basic auth checking via context.
+React exercise for implementing local storage hook and basic auth checking via context on outlet.
 
 ## Screenshots
 
@@ -10,4 +10,4 @@ React exercise for implementing local storage hook and basic auth checking via c
 
 ## License
 
-[MIT](License)
+[MIT](LICENSE)
